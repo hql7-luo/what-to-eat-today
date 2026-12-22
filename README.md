@@ -102,7 +102,7 @@ Zustand 持久化数据带有明确版本号和字段校验。当前版本为 v3
 
 ## 技术栈
 
-- Next.js 16.3 App Router
+- Next.js 16.4 App Router
 - React 19 + TypeScript
 - Tailwind CSS 4.3
 - Motion for React 12

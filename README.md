@@ -1,6 +1,6 @@
 # 今天吃什么 · What to Eat Today
 
-[Live Demo](https://hql7-luo.github.io/what-to-eat-today/) · [GitHub Repository](https://github.com/hql7-luo/what-to-eat-today) · Version: `v0.1.0`
+[Live Demo](https://hql7-luo.github.io/what-to-eat-today/) · [GitHub Repository](https://github.com/hql7-luo/what-to-eat-today) · Version: `v1.0.0`
 
 一个把“今天吃什么”变成**偏好筛选 → 可解释加权推荐 → 游戏化抽取**的本地决策工具。回答 5 个问题，从 92 道菜品资料中生成约 10 个候选，得到一份带推荐理由的餐食建议。
 
